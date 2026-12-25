@@ -1,52 +1,70 @@
-name: Bug report
-description: Report a bug or unexpected behavior in Pasteveil
+name: Bug Report
+description: Report broken behavior, crashes, or UI issues across Chrome, VS Code, CLI, or Dashboard
 title: "[Bug]: "
-labels: ["bug"]
+labels: ["bug", "triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a bug! **Never paste real secrets, API keys, or private `.env` values here.**
-        For security vulnerabilities or bypasses, email **security@pasteveil.com** instead of opening a public issue.
+        > [!CAUTION]
+        > **Never paste real API keys, passwords, tokens, or private `.env` values in a public issue.**
+        > Always reproduce with a dummy value (e.g. `sk_test_dummy_12345`).
+        > For security vulnerabilities or secret-leak bypasses, email **[security@pasteveil.com](mailto:security@pasteveil.com)** privately instead.
 
   - type: dropdown
     id: surface
     attributes:
       label: Surface
-      description: Which part of Pasteveil is affected?
+      description: Which Pasteveil component is affected?
       options:
-        - VS Code Extension (Claude Code / Codex / Antigravity / Terminal)
-        - Chrome Extension
+        - VS Code Extension (hooks / terminal / editor)
+        - Chrome Extension (paste / file upload / popup)
         - CLI (pasteveil / pasteveil-scan / pasteveil-import)
-        - Dashboard / Web App
-        - Documentation / Website
+        - Web Dashboard (pasteveil.com)
+        - Verification / Docs / Website
     validations:
       required: true
+
+  - type: dropdown
+    id: ai_tool
+    attributes:
+      label: AI Tool or Integration (if applicable)
+      options:
+        - Not applicable
+        - Claude Code (terminal / VS Code panel)
+        - Codex (terminal / VS Code panel)
+        - Antigravity
+        - ChatGPT / Claude.ai / Gemini (browser)
+        - 1Password / HashiCorp Vault / Doppler / AWS / Infisical
+        - Git hooks / CI pipeline
+        - Other
+    validations:
+      required: false
 
   - type: input
-    id: version
+    id: environment
     attributes:
-      label: Version & OS
-      description: Extension/CLI version and operating system
-      placeholder: "e.g. VS Code ext 0.1.124, macOS 15, Claude Code 2.x"
+      label: Environment & Version
+      description: Pasteveil version, OS, and shell or browser version
+      placeholder: "e.g. VS Code ext 0.1.124 · macOS 15 (zsh) · Claude Code 2.1"
     validations:
       required: true
 
   - type: textarea
-    id: description
+    id: summary
     attributes:
       label: What happened?
-      description: Clear description of the bug (use dummy secrets only).
+      description: Clear, concise description of the bug.
     validations:
       required: true
 
   - type: textarea
-    id: steps
+    id: repro
     attributes:
-      label: Steps to reproduce
+      label: Steps to reproduce (using dummy values only)
       placeholder: |
-        1. Register a dummy secret like `sk_test_dummy_12345`
-        2. Run ...
+        1. Register a dummy secret: `sk_test_dummy_12345`
+        2. Run or paste ...
         3. Observe ...
     validations:
       required: true
@@ -55,4 +73,19 @@ body:
     id: expected
     attributes:
       label: Expected behavior
-      description: What did you expect to happen instead?
+      description: What did you expect Pasteveil to do instead?
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: Relevant error message, exit code, or sanitized output from `Pasteveil: Show status` / `Pasteveil: Show what was sent`.
+      render: text
+
+  - type: checkboxes
+    id: safety_check
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I have verified this report contains NO real secrets, credentials, or private company data.
+          required: true

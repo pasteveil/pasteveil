@@ -1,0 +1,68 @@
+name: False Block / Workflow Friction
+description: Report a safe command, file read, or paste that Pasteveil blocked unexpectedly
+title: "[Friction]: "
+labels: ["false-block", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pasteveil is built to stop real leaks **without breaking everyday developer workflows**.
+        If a safe command or paste was blocked unnecessarily, share the exact shape here (with dummy paths/values) so we can tighten the rule and add a regression test.
+
+        > [!CAUTION]
+        > **Never include real secrets or private file contents.** Use dummy values like `sk_test_dummy_12345`.
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did the block happen?
+      options:
+        - Claude Code hook (Bash / Read / Grep / Prompt)
+        - Codex hook (shell / prompt)
+        - Antigravity hook
+        - VS Code integrated terminal / chat input
+        - Chrome Extension (paste or file upload)
+        - Git pre-commit / pre-push (`pasteveil-scan`)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Pasteveil Version & OS
+      placeholder: "e.g. VS Code ext 0.1.124 · macOS (zsh) / CLI 1.6.33"
+    validations:
+      required: true
+
+  - type: textarea
+    id: command_or_action
+    attributes:
+      label: Exact command or action that was blocked (sanitized)
+      description: Share the sanitized shell command, file pattern, or paste action.
+      placeholder: "e.g. git diff --stat HEAD~1 | head -20"
+      render: bash
+    validations:
+      required: true
+
+  - type: textarea
+    id: block_message
+    attributes:
+      label: Message shown by Pasteveil
+      description: Copy the exact block reason or notice Pasteveil displayed.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: why_safe
+    attributes:
+      label: Why should this be allowed?
+      description: Briefly explain why this command or paste does not expose a registered secret.
+
+  - type: checkboxes
+    id: safety_check
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I have removed all real secrets, internal hostnames, and private file contents from this report.
+          required: true

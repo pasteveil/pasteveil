@@ -1,11 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Report a Security Vulnerability (Private)
+  - name: "Security Vulnerability or Bypass (Private)"
     url: https://pasteveil.com/security#disclosure
-    about: Do not open a public issue for security bugs — report privately to security@pasteveil.com.
-  - name: Pasteveil Documentation
-    url: https://pasteveil.com/docs
-    about: Setup guides, cryptography overview, and reference docs.
-  - name: Live Proof & Verification
+    about: Never open a public issue for security bugs — report privately to security@pasteveil.com.
+  - name: "Verify Offline & Live Proof Lab"
     url: https://pasteveil.com/proof
-    about: Verify Pasteveil's zero-plaintext claims directly in your browser.
+    about: Test Pasteveil's 0-byte plaintext guarantee live in Chrome DevTools or verify packages offline.
+  - name: "Documentation & Setup Guides"
+    url: https://pasteveil.com/docs
+    about: Setup for Chrome, VS Code, Claude Code, Codex, Antigravity, CLI, and 1Password.
+  - name: "Direct Founder Contact"
+    url: mailto:amit@pasteveil.com
+    about: Questions about team plans, enterprise security reviews, or custom deployments.
