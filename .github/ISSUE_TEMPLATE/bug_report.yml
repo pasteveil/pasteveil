@@ -1,0 +1,58 @@
+name: Bug report
+description: Report a bug or unexpected behavior in Pasteveil
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! **Never paste real secrets, API keys, or private `.env` values here.**
+        For security vulnerabilities or bypasses, email **security@pasteveil.com** instead of opening a public issue.
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Surface
+      description: Which part of Pasteveil is affected?
+      options:
+        - VS Code Extension (Claude Code / Codex / Antigravity / Terminal)
+        - Chrome Extension
+        - CLI (pasteveil / pasteveil-scan / pasteveil-import)
+        - Dashboard / Web App
+        - Documentation / Website
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version & OS
+      description: Extension/CLI version and operating system
+      placeholder: "e.g. VS Code ext 0.1.124, macOS 15, Claude Code 2.x"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug (use dummy secrets only).
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Register a dummy secret like `sk_test_dummy_12345`
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
