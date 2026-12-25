@@ -1,0 +1,33 @@
+name: Verify Live Integrity
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+jobs:
+  verify-live-parity:
+    name: Verify repo files match pasteveil.com byte-for-byte
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Syntax-check verifier & validate release hashes JSON
+        run: |
+          node --check verify/verify-pasteveil.mjs
+          node -e 'JSON.parse(require("fs").readFileSync("verify/release-hashes.json", "utf8")); console.log("JSON valid");'
+
+      - name: Compare repo files against live pasteveil.com
+        run: |
+          curl -fsSL https://pasteveil.com/verify-pasteveil.mjs -o /tmp/live-verify-pasteveil.mjs
+          curl -fsSL https://pasteveil.com/release-hashes.json -o /tmp/live-release-hashes.json
+          cmp -s verify/verify-pasteveil.mjs /tmp/live-verify-pasteveil.mjs && echo "OK: verify-pasteveil.mjs matches live pasteveil.com byte-for-byte"
+          cmp -s verify/release-hashes.json /tmp/live-release-hashes.json && echo "OK: release-hashes.json matches live pasteveil.com byte-for-byte"

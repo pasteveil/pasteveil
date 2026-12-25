@@ -15,6 +15,7 @@
 </p>
 
 <p>
+  <a href="https://github.com/pasteveil/pasteveil/actions/workflows/verify-integrity.yml"><img src="https://github.com/pasteveil/pasteveil/actions/workflows/verify-integrity.yml/badge.svg" alt="Verify Live Integrity" /></a>
   <a href="https://pasteveil.com/proof"><img src="https://img.shields.io/badge/Plaintext_Egress-0_Bytes-18181b?style=flat-square&labelColor=09090b&color=c96442" alt="0 Bytes Plaintext Egress" /></a>
   <a href="https://pasteveil.com/verify"><img src="https://img.shields.io/badge/Verification-Offline_SHA--256-18181b?style=flat-square&labelColor=09090b&color=3f3f46" alt="Offline SHA-256 Verification" /></a>
   <a href="https://www.npmjs.com/package/pasteveil"><img src="https://img.shields.io/badge/CLI-npm_pasteveil-18181b?style=flat-square&labelColor=09090b&color=3f3f46" alt="npm pasteveil" /></a>
@@ -133,6 +134,19 @@ Workspace owners can download every stored database table at **[pasteveil.com/yo
 - **Exact details:** Full threat model and exact outbound field inventory are published at [pasteveil.com/security](https://pasteveil.com/security) and [pasteveil.com/privacy](https://pasteveil.com/privacy).
 
 </details>
+
+---
+
+## What's in This Repository
+
+| File / Folder | Purpose |
+|---|---|
+| [`verify/verify-pasteveil.mjs`](verify/verify-pasteveil.mjs) | Zero-dependency offline SHA-256 verifier for installed Chrome & VS Code packages |
+| [`verify/release-hashes.json`](verify/release-hashes.json) | Published SHA-256 release hashes (checked daily against `pasteveil.com` via GitHub Actions) |
+| [`THREAT_MODEL.md`](THREAT_MODEL.md) | Attacker vs. defender threat matrix, cryptographic summary, and honest boundaries |
+| [`TELEMETRY.md`](TELEMETRY.md) | Exact outbound request inventory, local storage layout, and opt-out controls |
+| [`SECURITY.md`](SECURITY.md) | Private vulnerability disclosure policy, scope, and safe harbor |
+| [`SUPPORT.md`](SUPPORT.md) | Support channels and 60-second self-diagnostics |
 
 ---
 
