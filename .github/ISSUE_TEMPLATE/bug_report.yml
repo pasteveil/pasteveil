@@ -79,7 +79,7 @@ body:
     id: diagnostics
     attributes:
       label: Diagnostics (optional)
-      description: Relevant error message, exit code, or sanitized output from `Pasteveil: Show status` / `Pasteveil: Show what was sent`.
+      description: "Relevant error message, exit code, or sanitized output from `Pasteveil: Show status` / `Pasteveil: Show what was sent`."
       render: text
 
   - type: checkboxes
