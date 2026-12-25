@@ -15,10 +15,17 @@
 </p>
 
 <p>
+  <a href="https://chromewebstore.google.com/detail/pasteveil/ppjmfepikimghngabnnlhckcifjgbkpo"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-18181b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=09090b&color=c96442" alt="Install Pasteveil for Chrome" /></a>
+  &nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=pasteveil.pasteveil-vscode"><img src="https://img.shields.io/badge/VS_Code-Marketplace-18181b?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil for VS Code" /></a>
+  &nbsp;
+  <a href="https://www.npmjs.com/package/pasteveil"><img src="https://img.shields.io/badge/CLI-npm_install_pasteveil-18181b?style=for-the-badge&logo=npm&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil CLI from npm" /></a>
+</p>
+
+<p>
   <a href="https://github.com/pasteveil/pasteveil/actions/workflows/verify-integrity.yml"><img src="https://github.com/pasteveil/pasteveil/actions/workflows/verify-integrity.yml/badge.svg" alt="Verify Live Integrity" /></a>
   <a href="https://pasteveil.com/proof"><img src="https://img.shields.io/badge/Plaintext_Egress-0_Bytes-18181b?style=flat-square&labelColor=09090b&color=c96442" alt="0 Bytes Plaintext Egress" /></a>
   <a href="https://pasteveil.com/verify"><img src="https://img.shields.io/badge/Verification-Offline_SHA--256-18181b?style=flat-square&labelColor=09090b&color=3f3f46" alt="Offline SHA-256 Verification" /></a>
-  <a href="https://www.npmjs.com/package/pasteveil"><img src="https://img.shields.io/badge/CLI-npm_pasteveil-18181b?style=flat-square&labelColor=09090b&color=3f3f46" alt="npm pasteveil" /></a>
   <a href="https://pasteveil.com/security"><img src="https://img.shields.io/badge/Platforms-macOS_%C2%B7_Linux_%C2%B7_Chrome-18181b?style=flat-square&labelColor=09090b&color=3f3f46" alt="Platforms" /></a>
 </p>
 
@@ -93,12 +100,12 @@ Workspace owners can download every stored database table at **[pasteveil.com/yo
 
 ## Surfaces Protected
 
-| Surface | Coverage |
-|---|---|
-| **Chrome Extension** | Blocks or redacts registered secrets in pastes and multi-file uploads across browser AI tools (ChatGPT, Claude, Gemini, etc.). |
-| **VS Code Extension** | Protects **Claude Code**, **Codex**, **Antigravity**, integrated terminal pastes, VS Code AI chat inputs, and editor files on **macOS & Linux**. |
-| **CLI (`pasteveil`)** | Local Git pre-commit & pre-push hooks (`pasteveil-scan`), CI scanning, and vault imports from **1Password, HashiCorp Vault, Doppler, AWS Secrets Manager, and Infisical**. |
-| **Admin Dashboard** | Workspace policies, redaction controls, zero-knowledge Event Log, fleet coverage, compliance reports, and `/your-data` export. |
+| Surface | Coverage | Install |
+|---|---|---|
+| **Chrome Extension** | Blocks or redacts registered secrets in pastes and multi-file uploads across browser AI tools (ChatGPT, Claude, Gemini, etc.). | [Chrome Web Store](https://chromewebstore.google.com/detail/pasteveil/ppjmfepikimghngabnnlhckcifjgbkpo) |
+| **VS Code Extension** | Protects **Claude Code**, **Codex**, **Antigravity**, integrated terminal pastes, VS Code AI chat inputs, and editor files on **macOS & Linux**. | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=pasteveil.pasteveil-vscode) |
+| **CLI (`pasteveil`)** | Local Git pre-commit & pre-push hooks (`pasteveil-scan`), CI scanning, and vault imports from **1Password, HashiCorp Vault, Doppler, AWS Secrets Manager, and Infisical**. | [`npm install -g pasteveil`](https://www.npmjs.com/package/pasteveil) |
+| **Admin Dashboard** | Workspace policies, redaction controls, zero-knowledge Event Log, fleet coverage, compliance reports, and `/your-data` export. | [pasteveil.com](https://pasteveil.com) |
 
 <br />
 
