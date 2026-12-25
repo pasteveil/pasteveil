@@ -109,24 +109,20 @@ Workspace owners can download every stored database table at **[pasteveil.com/yo
 
 <br />
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://pasteveil.com/marketplace/03-beyond-regex-defense.png" alt="Beyond regex defense for AI coding agents" width="100%" />
-      <p align="center"><sub><strong>Deep Shell &amp; Agent Defense</strong> — catches indirect reads, loops, redirects, and encoded exfiltration across Claude Code, Codex, and Antigravity.</sub></p>
-    </td>
-    <td width="50%">
-      <img src="https://pasteveil.com/marketplace/02-proprietary-code-protection.png" alt="Proprietary code and custom secret protection" width="100%" />
-      <p align="center"><sub><strong>Exact Match Beyond Regex</strong> — protects API keys, custom passwords, internal tokens, and multi-line proprietary snippets.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <img src="https://pasteveil.com/marketplace/04-event-log-zero-knowledge.png" alt="Zero-knowledge Event Log" width="100%" />
-      <p align="center"><sub><strong>Zero-Knowledge Event Log</strong> — records the secret's label, surface, and decision. Never the secret text, file content, or prompt.</sub></p>
-    </td>
-  </tr>
-</table>
+### Deep Shell & Agent Defense
+Catches indirect reads, loops, redirects, and encoded exfiltration across Claude Code, Codex, and Antigravity.
+
+<img src="https://pasteveil.com/marketplace/03-beyond-regex-defense.png" alt="Beyond regex defense for AI coding agents" width="100%" />
+
+### Exact Match Beyond Regex
+Protects API keys, custom passwords, internal tokens, and multi-line proprietary snippets — without regex guesswork.
+
+<img src="https://pasteveil.com/marketplace/02-proprietary-code-protection.png" alt="Proprietary code and custom secret protection" width="100%" />
+
+### Zero-Knowledge Event Log
+Records only the secret's label, surface, and decision — never the secret text, file content, or prompt.
+
+<img src="https://pasteveil.com/marketplace/04-event-log-zero-knowledge.png" alt="Zero-knowledge Event Log" width="100%" />
 
 ---
 
