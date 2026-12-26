@@ -16,7 +16,7 @@ Security fixes are shipped to the latest release of each active surface:
 |---|---|---|
 | **Chrome Extension** | Chrome Web Store (`1.0.x`) | Supported |
 | **VS Code Extension** | VS Code Marketplace (`0.1.x`, macOS & Linux) | Supported |
-| **CLI (`pasteveil`)** | npm (`1.6.x`) | Supported |
+| **CLI (`@pasteveil/cli`)** | npm (`1.6.x`) | Supported |
 | **Web Platform & API** | `pasteveil.com` | Supported |
 
 ---

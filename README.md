@@ -19,7 +19,7 @@
   &nbsp;
   <a href="https://marketplace.visualstudio.com/items?itemName=pasteveil.pasteveil-vscode"><img src="https://img.shields.io/badge/VS_Code-Marketplace-18181b?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil for VS Code" /></a>
   &nbsp;
-  <a href="https://www.npmjs.com/package/pasteveil"><img src="https://img.shields.io/badge/CLI-npm_install_pasteveil-18181b?style=for-the-badge&logo=npm&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil CLI from npm" /></a>
+  <a href="https://www.npmjs.com/package/@pasteveil/cli"><img src="https://img.shields.io/badge/CLI-@pasteveil%2Fcli-18181b?style=for-the-badge&logo=npm&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil CLI from npm" /></a>
 </p>
 
 <p>
@@ -104,7 +104,7 @@ Workspace owners can download every stored database table at **[pasteveil.com/yo
 |---|---|---|
 | **Chrome Extension** | Blocks or redacts registered secrets in pastes and multi-file uploads across browser AI tools (ChatGPT, Claude, Gemini, etc.). | [Chrome Web Store](https://chromewebstore.google.com/detail/pasteveil/ppjmfepikimghngabnnlhckcifjgbkpo) |
 | **VS Code Extension** | Protects **Claude Code**, **Codex**, **Antigravity**, integrated terminal pastes, VS Code AI chat inputs, and editor files on **macOS & Linux**. | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=pasteveil.pasteveil-vscode) |
-| **CLI (`pasteveil`)** | Local Git pre-commit & pre-push hooks (`pasteveil-scan`), CI scanning, and vault imports from **1Password, HashiCorp Vault, Doppler, AWS Secrets Manager, and Infisical**. | [`npm install -g pasteveil`](https://www.npmjs.com/package/pasteveil) |
+| **CLI (`@pasteveil/cli`)** | Local Git pre-commit & pre-push hooks (`pasteveil-scan`), CI scanning, and vault imports from **1Password, HashiCorp Vault, Doppler, AWS Secrets Manager, and Infisical**. | [`npm install -g @pasteveil/cli`](https://www.npmjs.com/package/@pasteveil/cli) |
 | **Admin Dashboard** | Workspace policies, redaction controls, zero-knowledge Event Log, fleet coverage, compliance reports, and `/your-data` export. | [pasteveil.com](https://pasteveil.com) |
 
 <br />
