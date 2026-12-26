@@ -144,10 +144,13 @@ Records only the secret's label, surface, and decision — never the secret text
 
 | File / Folder | Purpose |
 |---|---|
-| [`verify/verify-pasteveil.mjs`](verify/verify-pasteveil.mjs) | Zero-dependency offline SHA-256 verifier for installed Chrome & VS Code packages |
-| [`verify/release-hashes.json`](verify/release-hashes.json) | Published SHA-256 release hashes (checked daily against `pasteveil.com` via GitHub Actions) |
-| [`THREAT_MODEL.md`](THREAT_MODEL.md) | Attacker vs. defender threat matrix, cryptographic summary, and honest boundaries |
+| [`CRYPTOGRAPHY.md`](CRYPTOGRAPHY.md) | Key hierarchy & primitives whitepaper (Ristretto255 blind OPRF, AES-256-GCM, HKDF, split seal) |
+| [`THREAT_MODEL.md`](THREAT_MODEL.md) | Attacker vs. defender threat matrix and honest boundaries |
 | [`TELEMETRY.md`](TELEMETRY.md) | Exact outbound request inventory, local storage layout, and opt-out controls |
+| [`demo/try-to-bypass.md`](demo/try-to-bypass.md) | 60-second dummy-secret evasion test suite (10 real prompt-injection & shell attacks to run yourself) |
+| [`verify/verify-pasteveil.mjs`](verify/verify-pasteveil.mjs) | Zero-dependency offline SHA-256 verifier for installed Chrome & VS Code packages |
+| [`verify/audit-local.mjs`](verify/audit-local.mjs) | Read-only local self-auditor (`0` network calls) for permissions, `sent-log.jsonl`, and hook entries |
+| [`verify/release-hashes.json`](verify/release-hashes.json) | Published SHA-256 release hashes (checked daily against `pasteveil.com` via GitHub Actions) |
 | [`SECURITY.md`](SECURITY.md) | Private vulnerability disclosure policy, scope, and safe harbor |
 | [`SUPPORT.md`](SUPPORT.md) | Support channels and 60-second self-diagnostics |
 

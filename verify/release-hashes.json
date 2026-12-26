@@ -210,6 +210,24 @@
     {
       "surface": "vscode",
       "name": "Pasteveil for VS Code",
+      "version": "0.1.125",
+      "manifest": "12731e32b16c086408819c4a8f0a68e05fdd2e08ea332c841ace56da2321a8d2",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "e6213cf811fe75ab67b974c47cb42257bc2c184834f1eaed6c600a1e74163fdd"],
+        ["out/hook.js", "d4295b8af1fb82811dcf329c8ed21c4034f31ea8ebc6ca052b4772081e0cd218"],
+        ["out/uninstall.js", "ec05e7ca20427951769cedb995c8f966bee543140c2375964389efbd073b6eef"],
+        ["package.json", "ef73b137a44bf516f83afdb0730c0aee2c25cec2a1a402f7e04ab5a878f2dde4"],
+        ["readme.md", "c2e70eb6b0f333ae50ccafdcdae2093438bd5a71676f5b1e32bf9ea40359a21e"]
+      ]
+    },
+    {
+      "surface": "vscode",
+      "name": "Pasteveil for VS Code",
       "version": "0.1.124",
       "manifest": "1291bf3da3c0229b83964fb3c42815a1704673e01da1b1702fcdd8731f72c22d",
       "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
