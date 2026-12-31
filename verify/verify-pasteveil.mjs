@@ -84,7 +84,7 @@ export function claimedSurface(files, readText) {
   try {
     if (names.has("package.json")) {
       const pkg = JSON.parse(readText("package.json"));
-      if (pkg && pkg.publisher === "pasteveil") return { surface: "vscode", version: String(pkg.version) };
+      if (pkg && pkg.publisher === "pasteveil") return { surface: pkg.name === "pasteveil-vscode-windows" ? "vscode-windows" : "vscode", version: String(pkg.version) };
     }
     if (names.has("manifest.json")) {
       const manifest = JSON.parse(readText("manifest.json"));

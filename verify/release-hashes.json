@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "verifier": {"file":"verify-pasteveil.mjs","sha256":"7a469b9f09b60c23262f24ee7059b7758e1933ef5c21000f7671b63eb7b202f6"},
+  "verifier": {"file":"verify-pasteveil.mjs","sha256":"e64a321a40f62c4cafd8356d3f102117526d1aed22381d00adb0affb4b365a6e"},
   "releases": [
     {
       "surface": "chrome",
@@ -205,6 +205,150 @@
         ["secrets.html", "687e954fd4c643f9d599d3083ef93cbb1a3f48db4f29a586cba1918832ed5f36"],
         ["sent.html", "4996089f729a3725c8fb287cca21746322b3f034d65ca3bd30e516534dd3fd42"],
         ["sent.js", "1c86c499441bdcee22116ddaff2e3b2fc1531ea0259310d80b5e20e3f5725436"]
+      ]
+    },
+    {
+      "surface": "vscode-windows",
+      "name": "Pasteveil for VS Code on Windows",
+      "version": "0.1.2",
+      "manifest": "41ccc597a331dd20bf7d934f09ca8f32ab62e8428cbc97cdc18e551bc0d866de",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "297305983e40fcba2fd5a1519f0309ebd2a14beb54f744a7bc4f81a07e7465de"],
+        ["out/hook.js", "84ced3fd9eaadd6e969f0dfee06c883671e7cfe6fd5a11b15db991e3a50e475c"],
+        ["out/uninstall.js", "b7807522587f833666f7814beb247a6ae1b001edfd83d3c9acd88845395483ef"],
+        ["package.json", "0d029d8c9651f302174fd75e95e1d66e30e8b203aa60fc446032257b4fd11da8"],
+        ["readme.md", "f542893c9f510157afa75a8a72921f293aa0ae1a36e044c8ebcbd3ceda663eff"]
+      ]
+    },
+    {
+      "surface": "vscode-windows",
+      "name": "Pasteveil for VS Code on Windows",
+      "version": "0.1.1",
+      "manifest": "3fee8588c874ea21a0388b6b12f0d53e543428ab50a81fc7e0e92edcb2431c10",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "0df93ba868359ee06865e43014b723f1897968fe085ea045d5fde87999fe72b8"],
+        ["out/hook.js", "bda1ec900360e89adcc0b99d271358dedd44a334e94bae9050a274453f2ac857"],
+        ["out/uninstall.js", "10eb12212bd8e627c1afd1caca2b19931a2173c50c6347e82605d0421d395335"],
+        ["package.json", "af9dd71237e83a7a9524d5ae87a4b12799e47882053f22869cf49d54e8259eeb"],
+        ["readme.md", "c85591e1c24ea58d55790f1eef70da538cfb1d26eb043e62a6e42f6480ac2481"]
+      ]
+    },
+    {
+      "surface": "vscode-windows",
+      "name": "Pasteveil for VS Code on Windows",
+      "version": "0.1.0",
+      "manifest": "84a3dc7e051b478274ddf978f6c42b73162bc4daeefaadafc193dfd08d3fa6d8",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "2894e873c36b05ac115328ec64776c8c12b0c600eb054bb0e2903f2a401586ad"],
+        ["out/hook.js", "976ad5c7a6088e592b2f31d2b3365afd43c16228374974d95e87c8fac29caf3a"],
+        ["out/uninstall.js", "2a2d7895ff641003e92fcb1a12d8713e07dae1c53c8cfd1062fe0409a54b44f5"],
+        ["package.json", "44f1200a647072d404605379de058b035b6ca146797fc6055ea45b590a4bae83"],
+        ["readme.md", "5002abb8d8dafd06c2592d0609b333fe709d2f0a8a8d153cdc725cb01d543885"]
+      ]
+    },
+    {
+      "surface": "vscode",
+      "name": "Pasteveil for VS Code",
+      "version": "0.1.130",
+      "manifest": "6d2b53be8faa9093ec54a4bb32c8195b281e741860f8ca7f3cf0d70be5c7256f",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "cfc89aea8beb6bf2a4f1532d658af893873916ec56cf06e2843672a17696c25c"],
+        ["out/hook.js", "1aef8298c99c46c0927bf334c05f5cd882f9fc3bc094b354dff9f790521aaf07"],
+        ["out/uninstall.js", "81de1c9d9f7d5b66a01507aeb54cb81908764f5117c1a097b1038e2a3c999a8f"],
+        ["package.json", "8eb98e64617ae98b3de51744ac7a8fedec68931e3d50b533dc5b63b0edc2fe83"],
+        ["readme.md", "4e04b3c6c8e293861b6156ac6bebc9a784fdb08a8c6043bd33d2c919665b00ea"]
+      ]
+    },
+    {
+      "surface": "vscode",
+      "name": "Pasteveil for VS Code",
+      "version": "0.1.129",
+      "manifest": "c185568a747e75bcd9916834ace5a1feae4efb307ee3250c5263c37d22738145",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "90f5a14bd9312095a46444ce59209d57956f8a3c54db7751982867167accab26"],
+        ["out/hook.js", "ab4739aa21d3e7aee1aebed457ee9667a940a2abf2147fb63340e154ede3f10a"],
+        ["out/uninstall.js", "d19d3bcdd2d36af6f8b6ad1b34d9949fa7de1de1812e8ea583ac869edb3d0250"],
+        ["package.json", "5f8f1596d8531bb40a5f77b598211c03bc39697355d1e40c25a67eec3e936f05"],
+        ["readme.md", "003187fa817ac0137a3b6745c8690f7ceeccb363cf69f01889ffc63f1eecb7fa"]
+      ]
+    },
+    {
+      "surface": "vscode",
+      "name": "Pasteveil for VS Code",
+      "version": "0.1.128",
+      "manifest": "78ea69a7584bc5c2b640b7c2e53dd04fe05bf2ad3c0640cdd40b208549822336",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "e6213cf811fe75ab67b974c47cb42257bc2c184834f1eaed6c600a1e74163fdd"],
+        ["out/hook.js", "d4295b8af1fb82811dcf329c8ed21c4034f31ea8ebc6ca052b4772081e0cd218"],
+        ["out/uninstall.js", "ec05e7ca20427951769cedb995c8f966bee543140c2375964389efbd073b6eef"],
+        ["package.json", "8233109f1033fb6d2b24cc47b90caf7b471aec628e892eaf50bff0bd36587b0a"],
+        ["readme.md", "d8a7527f2e99d1bf977aecee2c3a982aee80deb3815cebe81eb6148d471cb50f"]
+      ]
+    },
+    {
+      "surface": "vscode",
+      "name": "Pasteveil for VS Code",
+      "version": "0.1.127",
+      "manifest": "8aaea974449d86fe5a5f34361f360bdd71f7088cf59670367430670501206958",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "e6213cf811fe75ab67b974c47cb42257bc2c184834f1eaed6c600a1e74163fdd"],
+        ["out/hook.js", "d4295b8af1fb82811dcf329c8ed21c4034f31ea8ebc6ca052b4772081e0cd218"],
+        ["out/uninstall.js", "ec05e7ca20427951769cedb995c8f966bee543140c2375964389efbd073b6eef"],
+        ["package.json", "b230c58b092336b86f6a79429707a29002bb9323cca819fbe064c8674cbec23c"],
+        ["readme.md", "0f0cd6acdecd2a26905f1367a210b90e6dce114417c7fa5b3500316d8cb93913"]
+      ]
+    },
+    {
+      "surface": "vscode",
+      "name": "Pasteveil for VS Code",
+      "version": "0.1.126",
+      "manifest": "4892771563d7438eb4a27d3ac27edb6381c33f760acda59796ac9e591cd7de50",
+      "declared": ["events[].event","events[].type","events[].secretLabel","events[].secretLabels","events[].attemptCount","events[].risk","events[].toolDomain","events[].timestamp","events[].eventType","events[].secretIds","events[].scanMethod","events[].bypassVariant","events[].policyAction","events[].matchReason","extensionVersion","vscodeVersion","platform","claudeHooks","codexHooks","cursorHooks","antigravityHooks","claudeSandbox","listState.digest","listState.count","day","entries[].providerSlug","entries[].count","source","inviteCode","extensionId","client","userName","approval.id","approval.secret"],
+      "files": [
+        ["LICENSE.txt", "8faf4437d7c179fd8ff2dc5b065ab82287f9d851b61766a25c02fcfa311c6a5f"],
+        ["NOTICE", "14958e9f9c13d566d0ae139cf0256a282725930fef5091482f6d13366fcd0c96"],
+        ["icon.png", "311bb31409444c7aee6336ea1c33ffa5f02846dca7adaa5a882f82fac79a996d"],
+        ["icons/pasteveil-mark.woff", "d8dcc868ec648a5cbd7eddd3b6e449ad7d06f61af5dbd61803028f12d5662fcb"],
+        ["out/extension.js", "e6213cf811fe75ab67b974c47cb42257bc2c184834f1eaed6c600a1e74163fdd"],
+        ["out/hook.js", "d4295b8af1fb82811dcf329c8ed21c4034f31ea8ebc6ca052b4772081e0cd218"],
+        ["out/uninstall.js", "ec05e7ca20427951769cedb995c8f966bee543140c2375964389efbd073b6eef"],
+        ["package.json", "d7540c6da9741e7da0730d2ea556521d1edb1e55ac34c9f7f3ab331a756a493b"],
+        ["readme.md", "31d79d5bd8bd29d960c510168515cffd5f93fd16601f3cf95bcee3c931e5020e"]
       ]
     },
     {
