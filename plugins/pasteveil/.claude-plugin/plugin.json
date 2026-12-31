@@ -1,0 +1,11 @@
+{
+  "name": "pasteveil",
+  "displayName": "Pasteveil",
+  "version": "1.0.0",
+  "description": "For macOS and Linux. Keeps the secrets you registered out of Claude Code: prompts, files, commands and what they return are checked on your computer against one-way fingerprints.",
+  "author": { "name": "Pasteveil", "url": "https://pasteveil.com" },
+  "homepage": "https://pasteveil.com",
+  "repository": "https://github.com/pasteveil/pasteveil",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["secrets", "dlp", "redaction", "security", "api-keys"]
+}

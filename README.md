@@ -51,6 +51,19 @@
 
 ---
 
+<!-- claude-code-plugin -->
+## Claude Code plugin
+
+The check of the editor extension without an editor: in a terminal, over SSH and in any IDE that runs Claude Code. For macOS and Linux, not Alpine.
+
+```
+/plugin marketplace add pasteveil/pasteveil
+/plugin install pasteveil@pasteveil
+```
+
+Then connect the computer in a terminal of its own: `npx -p @pasteveil/cli pasteveil-connect`. What it does, what leaves your computer and what it does not do: [plugins/pasteveil](plugins/pasteveil/README.md).
+<!-- /claude-code-plugin -->
+
 ## Why Pasteveil
 
 | Layer | What it protects | Where the gap is |

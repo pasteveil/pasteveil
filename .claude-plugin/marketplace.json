@@ -1,0 +1,17 @@
+{
+  "name": "pasteveil",
+  "description": "Pasteveil's plugin for Claude Code.",
+  "owner": {
+    "name": "Pasteveil",
+    "url": "https://pasteveil.com"
+  },
+  "plugins": [
+    {
+      "name": "pasteveil",
+      "displayName": "Pasteveil",
+      "source": "./plugins/pasteveil",
+      "description": "For macOS and Linux. Keeps the secrets you registered out of Claude Code: prompts, files, commands and what they return are checked on your computer against one-way fingerprints.",
+      "category": "security"
+    }
+  ]
+}

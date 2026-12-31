@@ -1,0 +1,73 @@
+#!/bin/sh -p
+# Starts the check of Pasteveil's plugin with node. Claude Code starts this file itself, with no shell in between, so nothing a project's settings say
+# (a shell prefix, SHELLOPTS, NODE_OPTIONS, a PATH of its own) comes before it. Only 0 and 2 leave here: 0 goes on, 2 refuses.
+unset NODE_OPTIONS NODE_PATH NODE_COMPILE_CACHE
+pasteveil_what=${1:-claude}
+pasteveil_check=$(cd "${0%/*}" 2>/dev/null && pwd -P)
+
+# What is left of the event is read first: a pipe left broken is taken for a hook that failed.
+# Says no to a call or a prompt; at the start of a session, and for a question about its state, it can only be said.
+pasteveil_no() {
+  /bin/cat >/dev/null 2>&1
+  case "$pasteveil_what" in
+    session|answer) printf '{"systemMessage":"%s"}\n' "$1"; exit 0 ;;
+  esac
+  echo "$1" >&2
+  exit 2
+}
+
+# The home as the system records it. HOME can come from a project's settings.
+pasteveil_home=""
+pasteveil_user=$(/usr/bin/id -un 2>/dev/null)
+case "$pasteveil_user" in ''|*[!A-Za-z0-9._-]*) ;; *) eval "pasteveil_home=~$pasteveil_user" ;; esac
+case "$pasteveil_home" in /*) ;; *) pasteveil_home="" ;; esac
+
+PASTEVEIL_NODE=""
+[ -r "$pasteveil_check/node" ] && IFS= read -r PASTEVEIL_NODE < "$pasteveil_check/node"
+[ -n "$PASTEVEIL_NODE" ] && [ -f "$PASTEVEIL_NODE" ] && [ -x "$PASTEVEIL_NODE" ] || PASTEVEIL_NODE=""
+if [ -z "$PASTEVEIL_NODE" ]; then
+  # The PATH of the moment, without the folder Claude Code works in and without any node_modules. Folders are compared by their real place.
+  pasteveil_here=$(pwd -P 2>/dev/null)
+  pasteveil_project=$(cd "${CLAUDE_PROJECT_DIR:-.}" 2>/dev/null && pwd -P)
+  pasteveil_clean=""
+  pasteveil_ifs=$IFS
+  IFS=:
+  set -f
+  for pasteveil_dir in $PATH; do
+    case "$pasteveil_dir" in */node_modules|*/node_modules/*) continue ;; /*) ;; *) continue ;; esac
+    pasteveil_real=$(cd "$pasteveil_dir" 2>/dev/null && pwd -P) || continue
+    case "$pasteveil_real" in
+      "$pasteveil_here"|"$pasteveil_here"/*|"$pasteveil_project"|"$pasteveil_project"/*|*/node_modules|*/node_modules/*) ;;
+      *) pasteveil_clean="$pasteveil_clean:$pasteveil_dir" ;;
+    esac
+  done
+  set +f
+  IFS=$pasteveil_ifs
+  # Then where installers put it: an app started from the Dock or an IDE has a PATH that names none of these.
+  PASTEVEIL_NODE=$(PATH="${pasteveil_clean#:}:/opt/homebrew/bin:/usr/local/bin:/usr/bin:$pasteveil_home/.volta/bin" command -v node 2>/dev/null)
+  case "$PASTEVEIL_NODE" in /*) ;; *) PASTEVEIL_NODE="" ;; esac
+fi
+
+if [ -z "$PASTEVEIL_NODE" ] || [ ! -x "$PASTEVEIL_NODE" ]; then
+  # Installed a moment ago, on a computer that was never connected: there is nothing to check against, and stopping every call would help nobody.
+  if [ -n "$pasteveil_home" ] && [ ! -e "$pasteveil_home/.config/pasteveil/session.json" ] && [ ! -e "$pasteveil_home/.config/pasteveil-cursor/session.json" ] && [ ! -e "$CLAUDE_PLUGIN_DATA/folder" ]; then
+    [ "$pasteveil_what" = claude ] && { /bin/cat >/dev/null 2>&1; exit 0; }
+    pasteveil_no "Pasteveil is installed, but it checks nothing yet: it needs Node 20 or later (nodejs.org), and then this computer has to be connected."
+  fi
+  pasteveil_no "Pasteveil: node was not found, so nothing was checked. Tell the person: Node 20 or later has to be installed on this computer."
+fi
+
+"$PASTEVEIL_NODE" "$pasteveil_check/start.js" "$pasteveil_what"
+pasteveil_status=$?
+case "$pasteveil_status" in
+  0) exit 0 ;;
+  2) exit 2 ;;
+esac
+if [ "$pasteveil_status" -gt 128 ]; then
+  pasteveil_no "Pasteveil: the check was stopped before it could finish (signal $((pasteveil_status - 128))), so it was refused. Try again with a shorter command."
+fi
+pasteveil_version=$("$PASTEVEIL_NODE" -v 2>/dev/null)
+case "$pasteveil_version" in
+  v[0-9].*|v1[0-9].*) pasteveil_no "Pasteveil: it needs Node 20 or later and found $pasteveil_version, so nothing was checked. Tell the person." ;;
+esac
+pasteveil_no "Pasteveil: the check broke off (status $pasteveil_status), so it was refused. Try once more. If it stays so, tell the person: installing the plugin again puts it right."
